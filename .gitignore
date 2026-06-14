@@ -1,0 +1,10 @@
+node_modules/
+build/
+
+# Credenciales y tokens locales (nunca subir)
+credentials.json
+token.json
+.env
+
+# Logs
+*.log
